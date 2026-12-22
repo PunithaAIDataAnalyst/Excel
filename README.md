@@ -1,2 +1,7 @@
 # Excel
 Excel assignments and practical exercises covering data cleaning, data analysis, formulas, functions, sorting, filtering, and Pivot Tables. Demonstrating hands-on Excel skills through real-world data analysis tasks.
+
+# Excel Assignments,Practise and Projects
+
+1. EA1-Data Exploration
+ 
