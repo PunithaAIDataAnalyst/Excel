@@ -4,3 +4,5 @@ Excel assignments and practical exercises covering data cleaning, data analysis,
 # Excel Assignments,Practise and Projects
 
  - [EA1-Data Exploration](https://github.com/PunithaAIDataAnalyst/Excel/tree/main/EA1-Data%20Exploration)
+ - [EA2-Data Exploration](https://github.com/PunithaAIDataAnalyst/Excel/tree/main/EA2%20-Data%20Exploration))
+   
